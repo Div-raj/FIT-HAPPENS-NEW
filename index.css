@@ -1,0 +1,140 @@
+/* Custom CSS for Fit Happens App */
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1625;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff5d73;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff8e71;
+}
+
+/* Focus styles for better accessibility */
+*:focus {
+  outline: 2px solid #ff5d73;
+  outline-offset: 2px;
+}
+
+/* Custom animations */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(255, 93, 115, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(255, 93, 115, 0.8);
+  }
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Loading animation */
+@keyframes shimmer {
+  0% {
+    background-position: -200px 0;
+  }
+  100% {
+    background-position: calc(200px + 100%) 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #262236 25%, #1a1625 50%, #262236 75%);
+  background-size: 200px 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Custom button hover effects */
+.btn-hover-effect {
+  transition: all 0.3s ease;
+}
+
+.btn-hover-effect:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(255, 93, 115, 0.3);
+}
+
+/* Card hover effects */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Text selection */
+::selection {
+  background: rgba(255, 93, 115, 0.3);
+  color: #f1f1f1;
+}
+
+/* Disable text selection for certain elements */
+.no-select {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Custom input focus styles */
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #ff5d73 !important;
+  box-shadow: 0 0 0 3px rgba(255, 93, 115, 0.1) !important;
+}
+
+/* Custom checkbox styles */
+input[type="checkbox"]:checked {
+  background-color: #ff5d73 !important;
+  border-color: #ff5d73 !important;
+}
+
+/* Custom radio button styles */
+input[type="radio"]:checked {
+  background-color: #ff5d73 !important;
+  border-color: #ff5d73 !important;
+}
+
+/* Responsive text sizing */
+@media (max-width: 640px) {
+  .text-responsive {
+    font-size: 0.875rem;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .text-responsive {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  .text-responsive {
+    font-size: 1.125rem;
+  }
+} 

@@ -1,0 +1,30 @@
+{
+  "name": "dopy-of-fit-happens",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:gemini": "tsx --env-file=.env services/gemini.ts",
+    "test:gemini:alt": "tsx test-gemini.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^1.10.0",
+    "@google/generative-ai": "^0.24.1",
+    "chess.js": "^1.4.0",
+    "firebase": "^12.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.1",
+    "recharts": "^2.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "dotenv": "^17.2.3",
+    "tsx": "^4.20.6",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
